@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">Equal original frequencies – unequal observation</title>
+<desc id="desc">Equal original frequencies – unequal observation — original instructional schematic</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#425a6c"/></marker></defs>
+<rect width="960" height="500" fill="#fff"/>
+<text x="480" y="40" font-family="DejaVu Sans, sans-serif" font-size="26" text-anchor="middle" fill="#17354b" font-weight="bold">Equal original frequencies – unequal observation</text>
+<text x="250" y="105" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">Original</text>
+<text x="710" y="105" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">Observed</text>
+<rect x="110" y="145.0" width="105" height="235.0" fill="#287eaa"/>
+<text x="162" y="135.0" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">100</text>
+<text x="162" y="409" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">A</text>
+<rect x="250" y="145.0" width="105" height="235.0" fill="#b46826"/>
+<text x="302" y="135.0" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">100</text>
+<text x="302" y="409" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">B</text>
+<rect x="570" y="168.5" width="105" height="211.5" fill="#287eaa"/>
+<text x="622" y="158.5" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">90</text>
+<text x="622" y="409" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">A</text>
+<rect x="710" y="239.0" width="105" height="141.0" fill="#b46826"/>
+<text x="762" y="229.0" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">60</text>
+<text x="762" y="409" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">B</text>
+<line x1="80" y1="380" x2="400" y2="380" stroke="#425a6c" stroke-width="3"/>
+<line x1="540" y1="380" x2="860" y2="380" stroke="#425a6c" stroke-width="3"/>
+<text x="250" y="459" font-family="DejaVu Sans, sans-serif" font-size="24" text-anchor="middle" fill="#17354b" font-weight="normal">A: 50 %</text>
+<text x="710" y="459" font-family="DejaVu Sans, sans-serif" font-size="24" text-anchor="middle" fill="#17354b" font-weight="normal">A: 60 %</text>
+</svg>

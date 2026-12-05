@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">Ambiguous continuations in an archive graph</title>
+<desc id="desc">Ambiguous continuations in an archive graph — original instructional schematic</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#425a6c"/></marker></defs>
+<rect width="960" height="500" fill="#fff"/>
+<text x="480" y="40" font-family="DejaVu Sans, sans-serif" font-size="26" text-anchor="middle" fill="#17354b" font-weight="bold">Ambiguous continuations in an archive graph</text>
+<rect x="90" y="100" width="120" height="65" rx="9" fill="#e8f1f5" stroke="#56788a" stroke-width="2"/>
+<text x="150.0" y="139.5" font-family="DejaVu Sans, sans-serif" font-size="27" text-anchor="middle" fill="#17354b" font-weight="normal">A</text>
+<rect x="90" y="300" width="120" height="65" rx="9" fill="#e8f1f5" stroke="#56788a" stroke-width="2"/>
+<text x="150.0" y="339.5" font-family="DejaVu Sans, sans-serif" font-size="27" text-anchor="middle" fill="#17354b" font-weight="normal">B</text>
+<rect x="420" y="200" width="120" height="65" rx="9" fill="#f6e8cb" stroke="#56788a" stroke-width="2"/>
+<text x="480.0" y="239.5" font-family="DejaVu Sans, sans-serif" font-size="27" text-anchor="middle" fill="#17354b" font-weight="normal">R</text>
+<rect x="750" y="100" width="120" height="65" rx="9" fill="#e8f1f5" stroke="#56788a" stroke-width="2"/>
+<text x="810.0" y="139.5" font-family="DejaVu Sans, sans-serif" font-size="27" text-anchor="middle" fill="#17354b" font-weight="normal">C</text>
+<rect x="750" y="300" width="120" height="65" rx="9" fill="#e8f1f5" stroke="#56788a" stroke-width="2"/>
+<text x="810.0" y="339.5" font-family="DejaVu Sans, sans-serif" font-size="27" text-anchor="middle" fill="#17354b" font-weight="normal">D</text>
+<line x1="210" y1="132" x2="420" y2="223" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="210" y1="332" x2="420" y2="242" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="540" y1="223" x2="750" y2="132" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="540" y1="242" x2="750" y2="332" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="480" y="441" font-family="DejaVu Sans, sans-serif" font-size="24" text-anchor="middle" fill="#17354b" font-weight="normal">A → R → C   |   A → R → D</text>
+<text x="480" y="475" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#17354b" font-weight="normal">Neither path is uniquely supported</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">Distance matrix and ultrametric tree</title>
+<desc id="desc">Distance matrix and ultrametric tree — original instructional schematic</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#425a6c"/></marker></defs>
+<rect width="960" height="500" fill="#fff"/>
+<text x="480" y="40" font-family="DejaVu Sans, sans-serif" font-size="26" text-anchor="middle" fill="#17354b" font-weight="bold">Distance matrix and ultrametric tree</text>
+<text x="248" y="88" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">Distance matrix</text>
+<text x="712" y="88" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">UPGMA tree</text>
+<text x="155" y="130" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">A</text>
+<text x="90" y="180" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">A</text>
+<rect x="128" y="148" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="155.0" y="179.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">0</text>
+<rect x="193" y="148" width="54" height="49" rx="9" fill="#e1f2eb" stroke="#56788a" stroke-width="2"/>
+<text x="220.0" y="179.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">2</text>
+<rect x="258" y="148" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="285.0" y="179.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">8</text>
+<rect x="323" y="148" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="350.0" y="179.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">8</text>
+<text x="220" y="130" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">B</text>
+<text x="90" y="245" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">B</text>
+<rect x="128" y="213" width="54" height="49" rx="9" fill="#e1f2eb" stroke="#56788a" stroke-width="2"/>
+<text x="155.0" y="244.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">2</text>
+<rect x="193" y="213" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="220.0" y="244.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">0</text>
+<rect x="258" y="213" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="285.0" y="244.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">8</text>
+<rect x="323" y="213" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="350.0" y="244.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">8</text>
+<text x="285" y="130" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">C</text>
+<text x="90" y="310" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">C</text>
+<rect x="128" y="278" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="155.0" y="309.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">8</text>
+<rect x="193" y="278" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="220.0" y="309.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">8</text>
+<rect x="258" y="278" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="285.0" y="309.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">0</text>
+<rect x="323" y="278" width="54" height="49" rx="9" fill="#e1f2eb" stroke="#56788a" stroke-width="2"/>
+<text x="350.0" y="309.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">4</text>
+<text x="350" y="130" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">D</text>
+<text x="90" y="375" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">D</text>
+<rect x="128" y="343" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="155.0" y="374.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">8</text>
+<rect x="193" y="343" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="220.0" y="374.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">8</text>
+<rect x="258" y="343" width="54" height="49" rx="9" fill="#e1f2eb" stroke="#56788a" stroke-width="2"/>
+<text x="285.0" y="374.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">4</text>
+<rect x="323" y="343" width="54" height="49" rx="9" fill="#eef3f6" stroke="#56788a" stroke-width="2"/>
+<text x="350.0" y="374.5" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">0</text>
+<line x1="430" y1="250" x2="508" y2="250" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="540" y1="182" x2="540" y2="352" stroke="#425a6c" stroke-width="3"/>
+<line x1="540" y1="182" x2="705" y2="182" stroke="#425a6c" stroke-width="3"/>
+<line x1="540" y1="352" x2="650" y2="352" stroke="#425a6c" stroke-width="3"/>
+<line x1="705" y1="132" x2="705" y2="232" stroke="#425a6c" stroke-width="3"/>
+<line x1="650" y1="302" x2="650" y2="402" stroke="#425a6c" stroke-width="3"/>
+<line x1="705" y1="132" x2="760" y2="132" stroke="#425a6c" stroke-width="3"/>
+<text x="785" y="138" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="start" fill="#17354b" font-weight="normal">A</text>
+<line x1="705" y1="232" x2="760" y2="232" stroke="#425a6c" stroke-width="3"/>
+<text x="785" y="238" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="start" fill="#17354b" font-weight="normal">B</text>
+<line x1="650" y1="302" x2="760" y2="302" stroke="#425a6c" stroke-width="3"/>
+<text x="785" y="308" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="start" fill="#17354b" font-weight="normal">C</text>
+<line x1="650" y1="402" x2="760" y2="402" stroke="#425a6c" stroke-width="3"/>
+<text x="785" y="408" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="start" fill="#17354b" font-weight="normal">D</text>
+<text x="620" y="175" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">3</text>
+<text x="595" y="345" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">2</text>
+<text x="730" y="125" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">1</text>
+<text x="730" y="225" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">1</text>
+<text x="705" y="295" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">2</text>
+<text x="705" y="395" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">2</text>
+<text x="540" y="453" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" fill="#17354b" font-weight="normal">Root height = 4</text>
+<text x="480" y="484" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="middle" fill="#17354b" font-weight="normal">Illustrative distances • no sequence data</text>
+</svg>

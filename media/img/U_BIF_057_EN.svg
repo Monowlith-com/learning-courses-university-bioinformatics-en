@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="500" viewBox="0 0 691.2 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Learning Courses – original teaching diagram</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 691.2 360 
+L 691.2 0 
+L 0 0 
+z
+" style="fill: #f7fafc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 136.20096 207.36 
+L 268.28928 207.36 
+Q 279.072 207.36 279.072 202.968 
+L 279.072 145.872 
+Q 279.072 141.48 268.28928 141.48 
+L 136.20096 141.48 
+Q 125.41824 141.48 125.41824 145.872 
+L 125.41824 202.968 
+Q 125.41824 207.36 136.20096 207.36 
+z
+" clip-path="url(#p80c29d2209)" style="fill: #e0f1f0; stroke: #007d87; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 314.11584 207.36 
+L 446.20416 207.36 
+Q 456.98688 207.36 456.98688 202.968 
+L 456.98688 145.872 
+Q 456.98688 141.48 446.20416 141.48 
+L 314.11584 141.48 
+Q 303.33312 141.48 303.33312 145.872 
+L 303.33312 202.968 
+Q 303.33312 207.36 314.11584 207.36 
+z
+" clip-path="url(#p80c29d2209)" style="fill: #e0f1f0; stroke: #007d87; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 492.03072 207.36 
+L 624.11904 207.36 
+Q 634.90176 207.36 634.90176 202.968 
+L 634.90176 145.872 
+Q 634.90176 141.48 624.11904 141.48 
+L 492.03072 141.48 
+Q 481.248 141.48 481.248 145.872 
+L 481.248 202.968 
+Q 481.248 207.36 492.03072 207.36 
+z
+" clip-path="url(#p80c29d2209)" style="fill: #e0f1f0; stroke: #007d87; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="202.24512" y="177.73125" transform="rotate(-0 202.24512 177.73125)">Input v1</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="380.16" y="177.73125" transform="rotate(-0 380.16 177.73125)">Script v1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="558.07488" y="177.73125" transform="rotate(-0 558.07488 177.73125)">Output v1</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 282.149722 174.42 
+Q 291.203409 174.42 298.580046 174.42 
+" style="fill: none; stroke: #475569; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 293.380046 171.82 
+L 298.580046 174.42 
+L 293.380046 177.02 
+" style="fill: none; stroke: #475569; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 460.064602 174.42 
+Q 469.118289 174.42 476.494926 174.42 
+" style="fill: none; stroke: #475569; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 471.294926 171.82 
+L 476.494926 174.42 
+L 471.294926 177.02 
+" style="fill: none; stroke: #475569; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="380.16" y="255.672" transform="rotate(-0 380.16 255.672)">Unambiguous version mapping</text>
+   </g>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="345.6" y="35.277188" transform="rotate(-0 345.6 35.277188)">Provenance: record each version</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p80c29d2209">
+   <rect x="110.592" y="75.6" width="539.136" height="219.6"/>
+  </clipPath>
+ </defs>
+</svg>
